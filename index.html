@@ -17,17 +17,62 @@
 <body>
 
   <!-- HERO -->
-  <header class="hero">
+  <header class="hero" id="home">
     <h1>Glow Touch Salon</h1>
     <p>Your personal spa experience at home</p>
 
     <div class="hero-buttons">
+      <a href="#about" class="btn">About Us</a>
       <a href="#videos" class="btn">Watch Videos</a>
       <a href="#services" class="btn">Our Services</a>
+      <a href="#gallery" class="btn">Gallery</a>
       <a href="#booking" class="btn">Book an Appointment</a>
       <a href="#products" class="btn">Our Products</a>
     </div>
   </header>
+
+
+  <!-- ABOUT -->
+  <section id="about">
+    <h2>About Glow Touch</h2>
+
+    <p>
+      Welcome to Glow Touch Salon, a personal beauty and relaxation
+      experience designed to make every appointment feel special.
+      We offer a selection of skincare, haircare, makeup, and nail
+      services in a comfortable home setting.
+    </p>
+
+    <p>
+      Our goal is to provide thoughtful care, a relaxing atmosphere,
+      and a personalised experience with every visit.
+    </p>
+  </section>
+
+
+  <!-- OUR PROMISE -->
+  <section id="promise">
+    <h2>Our Promise</h2>
+
+    <div class="grid">
+
+      <div class="card">
+        <h3>Careful Service</h3>
+        <p>Every service is carried out with attention and care.</p>
+      </div>
+
+      <div class="card">
+        <h3>Comfortable Experience</h3>
+        <p>A calm and welcoming environment for every appointment.</p>
+      </div>
+
+      <div class="card">
+        <h3>Personal Attention</h3>
+        <p>Services are selected to suit each customer's preferences.</p>
+      </div>
+
+    </div>
+  </section>
 
 
   <!-- VIDEOS -->
@@ -68,54 +113,97 @@
   <section id="services">
     <h2>Our Services</h2>
 
+    <p>
+      Explore our available services and choose the experience
+      that suits you best.
+    </p>
+
     <div class="grid">
 
       <div class="card">
         <h3>Hair Care Treatment</h3>
         <p>Hair wash, conditioning treatment, blow dry, and light hair cream finish.</p>
+        <p class="duration">Duration: Approximately 1 hour</p>
         <p class="price">Price: ¥1,000</p>
       </div>
 
       <div class="card">
         <h3>Skincare Service</h3>
         <p>Cleanse, toner, serum, aloe, moisturizer, sunscreen, and primer. Includes relaxing hand and arm massage during setting time.</p>
+        <p class="duration">Duration: Approximately 1 hour</p>
         <p class="price">Price: ¥650</p>
       </div>
 
       <div class="card">
         <h3>Makeup</h3>
         <p>Choice of Natural, Soft Glam, or Glam makeup look.</p>
+        <p class="duration">Duration: Approximately 1 hour</p>
         <p class="price">Price: ¥750</p>
       </div>
 
       <div class="card">
         <h3>Manicure / Pedicure</h3>
         <p>Hands or feet cleaned, nails trimmed and shaped, warm towel nail care.</p>
+        <p class="duration">Duration: Approximately 1 hour</p>
         <p class="price">Price: ¥500</p>
       </div>
 
       <div class="card">
         <h3>Shoulder & Arm Massage</h3>
         <p>Gentle relaxing massage using light pressure.</p>
+        <p class="duration">Duration: Approximately 1 hour</p>
         <p class="price">Price: ¥300</p>
       </div>
 
       <div class="card">
         <h3>Nail Painting</h3>
         <p>Cuticles pushed back, nails prepared and painted with one even coat.</p>
+        <p class="duration">Duration: Approximately 1 hour</p>
         <p class="price">Price: ¥300</p>
       </div>
 
       <div class="card">
         <h3>Hairstyling</h3>
         <p>High ponytail, low ponytail, or bun styling.</p>
+        <p class="duration">Duration: Approximately 1 hour</p>
         <p class="price">Price: ¥150</p>
       </div>
 
       <div class="card premium">
         <h3>Glow Touch Premium</h3>
         <p>Full Glow Touch experience including every service.</p>
+        <p class="duration">Duration: Approximately 1 hour</p>
         <p class="price">Price: ¥2,500</p>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- GALLERY -->
+  <section id="gallery">
+    <h2>Our Gallery</h2>
+
+    <p>
+      Take a look at our salon setup, creative work, and
+      special Glow Touch moments.
+    </p>
+
+    <div class="gallery-grid">
+
+      <div class="gallery-item">
+        <img src="images/gallery1.jpg" alt="Glow Touch salon setup">
+        <p>Our Salon Setup</p>
+      </div>
+
+      <div class="gallery-item">
+        <img src="images/gallery2.jpg" alt="Glow Touch skincare setup">
+        <p>Skincare Experience</p>
+      </div>
+
+      <div class="gallery-item">
+        <img src="images/gallery3.jpg" alt="Glow Touch nail work">
+        <p>Creative Details</p>
       </div>
 
     </div>
@@ -145,12 +233,33 @@
       </iframe>
 
     </div>
+
+    <!-- BOOKING INSTRUCTIONS -->
+    <div class="booking-instructions">
+      <h3>How Booking Works</h3>
+
+      <ol>
+        <li>Choose the service you would like.</li>
+        <li>Submit your preferred date and time through the form.</li>
+        <li>Your request will be checked against the available schedule.</li>
+        <li>Wait for confirmation before considering your appointment final.</li>
+      </ol>
+
+      <p>
+        Please provide accurate booking details and mention any
+        preferences or special requests in the form.
+      </p>
+    </div>
   </section>
 
 
   <!-- PRODUCTS -->
   <section id="products">
     <h2>Our Products</h2>
+
+    <p>
+      Explore our selected products available through Glow Touch.
+    </p>
 
     <div class="grid">
 
@@ -170,9 +279,62 @@
   </section>
 
 
+  <!-- FAQ -->
+  <section id="faq">
+    <h2>Frequently Asked Questions</h2>
+
+    <div class="faq-list">
+
+      <div class="faq-item">
+        <h3>Can I book more than one service?</h3>
+        <p>
+          Yes. You can select your preferred services in the booking form.
+          Availability will be checked before confirmation.
+        </p>
+      </div>
+
+      <div class="faq-item">
+        <h3>Is my appointment confirmed immediately?</h3>
+        <p>
+          No. Submitting the form sends an appointment request.
+          Your appointment is confirmed separately after the schedule
+          has been checked.
+        </p>
+      </div>
+
+      <div class="faq-item">
+        <h3>Can I request a particular service style?</h3>
+        <p>
+          Yes. Add your preferences or requests in the booking form.
+        </p>
+      </div>
+
+      <div class="faq-item">
+        <h3>Can I change my appointment?</h3>
+        <p>
+          Please contact Glow Touch directly to request a change.
+          Changes depend on availability.
+        </p>
+      </div>
+
+      <div class="faq-item">
+        <h3>Where does Glow Touch operate?</h3>
+        <p>
+          Glow Touch is a home-based salon operating during its
+          seasonal opening period. Appointment details are shared
+          after confirmation.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+
   <!-- FOOTER -->
   <footer>
     <p>© 2026 Glow Touch Salon</p>
+    <p>Personal care. Comfortable experiences. Thoughtful service.</p>
+    <a href="#home">Back to Top</a>
   </footer>
 
 
