@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -6,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <title>Glow Touch Salon</title>
-  <meta name="description" content="Welcome to Glow Touch Salon. Explore our beauty services, watch our videos, and book your personal appointment.">
+  <meta name="description" content="Welcome to Glow Touch Salon. Explore our beauty services, read customer reviews, watch our videos, and book your personal appointment.">
 
   <link rel="stylesheet" href="style.css">
 
@@ -30,6 +29,8 @@
       <a href="#booking" class="btn">Book an Appointment</a>
       <a href="#manage-booking" class="btn">Manage Booking</a>
       <a href="#products" class="btn">Our Products</a>
+      <a href="#faq" class="btn">FAQs</a>
+      <a href="#reviews" class="btn">Customer Reviews</a>
       <a href="#contact" class="btn">Contact Us</a>
     </div>
   </header>
@@ -245,6 +246,7 @@
         <li>Enter your name and email address.</li>
         <li>Choose one service from the available services.</li>
         <li>Select an available date and time.</li>
+        <li>Choose whether you consent to your review being published on the website.</li>
         <li>Submit your booking to receive an automatic confirmation email.</li>
         <li>Use your personal booking link in the confirmation email to manage or cancel your appointment.</li>
       </ol>
@@ -430,6 +432,36 @@
   </section>
 
 
+  <!-- CUSTOMER REVIEWS -->
+  <section id="reviews">
+    <h2>Customer Reviews</h2>
+
+    <p class="reviews-intro">
+      Read about the experiences shared by our customers.
+      Thank you to everyone who takes the time to leave feedback.
+    </p>
+
+    <div
+      id="reviewsStatus"
+      class="reviews-status"
+      role="status"
+      aria-live="polite">
+      Loading customer reviews...
+    </div>
+
+    <div
+      id="reviewsList"
+      class="reviews-grid"
+      aria-live="polite">
+    </div>
+
+    <p class="reviews-note">
+      Reviews are published only after moderation and with the
+      customer's permission.
+    </p>
+  </section>
+
+
   <!-- CONTACT -->
   <section id="contact">
     <h2>Contact Glow Touch</h2>
@@ -470,6 +502,8 @@
     <p>© 2026 Glow Touch Salon</p>
     <p>Personal care. Comfortable experiences. Thoughtful service.</p>
     <p>
+      <a href="#reviews">Customer Reviews</a>
+      |
       <a href="#contact">Contact Us</a>
       |
       <a href="#faq">FAQs</a>
@@ -483,4 +517,3 @@
 
 </body>
 </html>
-
